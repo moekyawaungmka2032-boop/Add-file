@@ -1,0 +1,2 @@
+# Test 😎
+Emoji commit test ✅
